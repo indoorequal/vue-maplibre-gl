@@ -643,7 +643,7 @@ __metadata:
     eslint: "npm:^10.0.0"
     eslint-plugin-vue: "npm:^10.0.0"
     geojson: "npm:^0.5.0"
-    glob: "npm:^14.0.0"
+    glob: "npm:^15.0.0"
     globals: "npm:^17.0.0"
     maplibre-gl: "npm:^6.0.0"
     playwright: "npm:^1.62.1"
@@ -672,6 +672,13 @@ __metadata:
   version: 1.1.0
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
   checksum: 10/ef0e63803b1621f67242e0947bbc316998fc67aabe902be2b7139a818f5350ebfd3a878d535615862acbf6fb0d7de30fdc258c64b910d58c97c7a486dad40dfd
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
+  version: 1.1.9
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
+  checksum: 10/e1b9a02ee31c08e1ed8c2c0475d54ba86dff82f3039c6a75666f568210043c81772a43b1c6cb1872e167d79ba6c2f9158948ca2e1500e169bc800111d6fcd2f1
   languageName: node
   linkType: hard
 
@@ -3110,14 +3117,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^14.0.0":
-  version: 14.0.9
-  resolution: "glob@npm:14.0.9"
+"glob@npm:^15.0.0":
+  version: 15.0.8
+  resolution: "glob@npm:15.0.8"
   dependencies:
-    minimatch: "npm:^11.0.8"
-    minipass: "npm:^7.1.3"
-    path-scurry: "npm:^3.0.0"
-  checksum: 10/4901bf7141a9ffc80d67f0700e74ae2c590aefb0742ff32ef1bd141da09d715be341d9d7d604befe3d2e8cdd83aeb56860b6efc26d79dc9a800c5b8d07025614
+    minimatch: "npm:^11.0.16"
+    path-scurry: "npm:^4.1.2"
+  checksum: 10/cc3ce31c50d4ade3f7defc0c28fe7791ca4d303cc77c334803432d547857aa9873e8716bbe972b8ed798bbbf37eb9e64aa03bd894652df5922305747a7b2e8ac
   languageName: node
   linkType: hard
 
@@ -3779,13 +3785,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8":
+"minimatch@npm:^11.0.1, minimatch@npm:^11.0.5":
   version: 11.0.13
   resolution: "minimatch@npm:11.0.13"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
   checksum: 10/346d13e4cfe73ea23a0f4a83923ed43e1c9e7cf2e64fa5c1d39fc95626a8cbf95735bc95fab6d40c19f047701224b7070317518ef972edd0e617ad2439618bd4
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^11.0.16":
+  version: 11.0.18
+  resolution: "minimatch@npm:11.0.18"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10/230ca88c97ea80d26d3f5567211664a327309ad898dfd7f1cf7268fbdd292ebd2c14e0373c78766fafcea2b1e1ddce9ec685c8d25a5204a383a0356183373044
   languageName: node
   linkType: hard
 
@@ -4040,13 +4056,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^3.0.0":
-  version: 3.0.3
-  resolution: "path-scurry@npm:3.0.3"
-  dependencies:
-    lru-cache: "npm:^11.0.0"
-    minipass: "npm:^7.1.2"
-  checksum: 10/abbed2962f9e3e666c644d8b23d8250bd6a29140e55236f126f95c1d193bab5f949b1bb910712c4cec57ae4d438af7e66daacb119af297f00e44b9e5d77bb6b2
+"path-scurry@npm:^4.1.2":
+  version: 4.1.4
+  resolution: "path-scurry@npm:4.1.4"
+  checksum: 10/ecf9266044118e9f739681ba216f704752435feee4da735c7226d0f4b8ecf50ab82bd977d3ed7e9e0798a75dc4e38e051b64d6e33eb0982b8aa8d36461c0a7c8
   languageName: node
   linkType: hard
 
